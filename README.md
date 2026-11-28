@@ -19,8 +19,8 @@
 
 # Authoritative Nameservers
 
-* [coredns](https://github.com/coredns/coredns) ⭐ 14,464 | 🐛 297 | 🌐 Go | 📅 2026-11-27
-* [PowerDNS](https://github.com/PowerDNS/pdns) ⭐ 4,530 | 🐛 929 | 🌐 C++ | 📅 2026-11-27
+* [coredns](https://github.com/coredns/coredns) ⭐ 14,465 | 🐛 300 | 🌐 Go | 📅 2026-11-27
+* [PowerDNS](https://github.com/PowerDNS/pdns) ⭐ 4,531 | 🐛 929 | 🌐 C++ | 📅 2026-11-27
 * [tenta-dns](https://github.com/tenta-browser/tenta-dns) ⭐ 1,600 | 🐛 6 | 🌐 Go | 📅 2020-06-18
 * [robdns](https://github.com/robertdavidgraham/robdns) ⭐ 608 | 🐛 9 | 🌐 C | 📅 2015-12-09
 * [nsd](https://github.com/NLnetLabs/nsd) ⭐ 576 | 🐛 82 | 🌐 C | 📅 2026-11-25
@@ -32,13 +32,13 @@
 
 # Relevant Projects
 
-* [dog](https://github.com/ogham/dog) ⭐ 6,694 | 🐛 80 | 🌐 Rust | 📅 2024-05-29
-* [dnstwist](https://github.com/elceef/dnstwist/) ⭐ 5,793 | 🐛 21 | 🌐 Python | 📅 2025-04-15
-* [octodns](https://github.com/github/octodns/) ⭐ 3,792 | 🐛 5 | 🌐 Python | 📅 2026-11-27
+* [dog](https://github.com/ogham/dog) ⭐ 6,696 | 🐛 80 | 🌐 Rust | 📅 2024-05-29
+* [dnstwist](https://github.com/elceef/dnstwist/) ⭐ 5,795 | 🐛 21 | 🌐 Python | 📅 2025-04-15
+* [octodns](https://github.com/github/octodns/) ⭐ 3,791 | 🐛 5 | 🌐 Python | 📅 2026-11-27
 * [dnsjava](https://github.com/dnsjava/dnsjava) ⭐ 1,091 | 🐛 19 | 🌐 Java | 📅 2026-11-23
 * [denominator](https://github.com/Netflix/denominator) ⚠️ Archived
-* [zonemaster](https://github.com/dotse/zonemaster/) ⭐ 551 | 🐛 151 | 🌐 Perl | 📅 2026-11-23
-* [atomiadns](https://github.com/atomia/atomiadns) ⭐ 368 | 🐛 19 | 🌐 Perl | 📅 2024-09-05
+* [zonemaster](https://github.com/dotse/zonemaster/) ⭐ 552 | 🐛 151 | 🌐 Perl | 📅 2026-11-23
+* [atomiadns](https://github.com/atomia/atomiadns) ⭐ 367 | 🐛 19 | 🌐 Perl | 📅 2024-09-05
 * [opendnssec](https://github.com/opendnssec/opendnssec) ⭐ 118 | 🐛 23 | 🌐 C | 📅 2025-07-02
 * [dnssec-monitor](https://github.com/dotse/dnssec-monitor) ⭐ 25 | 🐛 1 | 🌐 Perl | 📅 2018-12-16
 * [NicTool](https://github.com/msimerson/NicTool) ⭐ 1 | 🐛 0 | 📅 2025-10-03

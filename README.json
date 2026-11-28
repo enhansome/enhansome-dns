@@ -16,10 +16,10 @@
             "language": "Go",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T04:14:46Z",
-            "open_issues": 297,
+            "open_issues": 300,
             "owner": "coredns",
             "repo": "coredns",
-            "stars": 14464,
+            "stars": 14465,
             "topics": [
               "cncf",
               "coredns",
@@ -47,7 +47,7 @@
             "open_issues": 929,
             "owner": "PowerDNS",
             "repo": "pdns",
-            "stars": 4530,
+            "stars": 4531,
             "topics": [
               "authoritative",
               "dns",
@@ -224,7 +224,7 @@
             "open_issues": 80,
             "owner": "ogham",
             "repo": "dog",
-            "stars": 6694,
+            "stars": 6696,
             "topics": [
               "client",
               "command-line",
@@ -250,7 +250,7 @@
             "open_issues": 21,
             "owner": "elceef",
             "repo": "dnstwist",
-            "stars": 5793,
+            "stars": 5795,
             "topics": [
               "dns",
               "domains",
@@ -284,7 +284,7 @@
             "open_issues": 5,
             "owner": "octodns",
             "repo": "octodns",
-            "stars": 3792,
+            "stars": 3791,
             "topics": [
               "dns",
               "infrastructure-as-code",
@@ -359,7 +359,7 @@
             "open_issues": 151,
             "owner": "zonemaster",
             "repo": "zonemaster",
-            "stars": 551,
+            "stars": 552,
             "topics": [
               "dns",
               "dnssec"
@@ -383,7 +383,7 @@
             "open_issues": 19,
             "owner": "atomia",
             "repo": "atomiadns",
-            "stars": 368,
+            "stars": 367,
             "topics": []
           },
           "first_seen": "2026-08-29T01:11:13.943Z"
@@ -528,7 +528,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:42:14.896Z",
+    "last_updated": "2026-11-28T22:57:38.234Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome DNS resources",
